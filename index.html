@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — Le dresseur de champignons</title>
-  <meta name="description" content="Politique de confidentialité de l'application Le dresseur de champignons (CORES RDI). Aucune donnée n'est collectée.">
+  <meta name="description" content="Politique de confidentialité de l'application Le dresseur de champignons (CORES RDI).">
   <style>
     :root { color-scheme: light dark; }
     body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; max-width: 42rem; margin: 0 auto; padding: 1.5rem; }
@@ -17,21 +17,21 @@
   </style>
 </head>
 <body>
-  <p class="meta"><a href="en/">English</a></p>
+  <p class="meta"><a href="en/">English</a> · <a href="conditions/">Conditions d’utilisation</a></p>
   <h1>Politique de confidentialité</h1>
   <p class="meta">Application : <strong>Le dresseur de champignons</strong><br>
   Responsable : Jeff Gravel (CORES RDI)<br>
   Courriel : <a href="mailto:coresrdi@gmail.com">coresrdi@gmail.com</a><br>
-  Date d’entrée en vigueur : 24 novembre 2026</p>
+  Date d’entrée en vigueur : [à fixer : date de sortie de la version avec l’option « Scènes en vidéo »]</p>
 
   <p>Cette politique décrit le traitement des renseignements personnels par l’application mobile <em>Le dresseur de champignons</em>, publiée par Jeff Gravel, faisant affaire sous le nom CORES RDI, au Québec (Canada). Elle est distincte de toute politique visant un autre logiciel de CORES RDI.</p>
 
-  <h2>1. Aucune collecte de données</h2>
-  <p>L’application <strong>ne collecte aucun renseignement personnel</strong>. Elle n’ouvre pas de compte, n’exige pas d’adresse courriel ni de nom, et n’envoie aucune donnée à CORES RDI, à Google, ni à un autre tiers.</p>
+  <h2>1. Aucune collecte de données par CORES RDI</h2>
+  <p>L’application <strong>ne collecte aucun renseignement personnel pour CORES RDI</strong>. Elle n’ouvre pas de compte et n’exige pas d’adresse courriel ni de nom. Elle n’envoie aucune donnée à CORES RDI. La seule exception est l’option « Scènes en vidéo », désactivée par défaut : si vous l’activez, le lecteur YouTube intégré communique avec les serveurs de Google (voir la section 6).</p>
   <p>Dans l’état actuel de l’application distribuée (paquet <code>com.coresrdi.dresseurdechampignons</code>) :</p>
   <ul>
-    <li>aucune permission Android n’est demandée (ni Internet, ni appareil photo, ni localisation, ni stockage externe) ;</li>
-    <li>l’application n’effectue aucun appel réseau ;</li>
+    <li>la seule permission Android demandée est l’accès à Internet, utilisé uniquement par l’option « Scènes en vidéo » lorsqu’elle est activée ; aucune permission d’appareil photo, de localisation ou de stockage externe n’est demandée ;</li>
+    <li>hors de cette option, l’application n’effectue aucun appel réseau ;</li>
     <li>il n’y a ni publicité, ni outil d’analytique, ni journalisation de pannes, ni achat intégré, ni services de jeux en ligne.</li>
   </ul>
 
@@ -50,7 +50,16 @@
   <h2>5. Modifications</h2>
   <p>Si une mise à jour venait à collecter des données, à demander une permission ou à se connecter à un réseau, cette politique serait mise à jour <strong>avant</strong> cette mise à jour de l’application, et la date ci-dessus serait révisée.</p>
 
+  <h2>6. Scènes en vidéo (lecteur YouTube)</h2>
+  <p>Le jeu offre une option <strong>« Scènes en vidéo »</strong> dans le menu pause. Elle est <strong>désactivée par défaut</strong>. Tant qu’elle reste désactivée, aucune vidéo n’est chargée et le jeu ne se connecte pas à Internet pour cette fonction.</p>
+  <p>Si vous activez cette option, certaines scènes clés sont présentées sous forme de vidéo, lue dans le jeu par le lecteur intégré de YouTube. Le jeu utilise pour cela les <strong>YouTube API Services</strong>. La vidéo est chargée directement depuis les serveurs de YouTube et de Google. CORES RDI ne reçoit aucune de ces données et ne les conserve pas.</p>
+  <p>Lors du chargement et de la lecture d’une vidéo, Google (YouTube) peut recevoir des informations comme votre <strong>adresse IP</strong>, des <strong>informations sur votre appareil, votre système et le navigateur intégré</strong> (la WebView d’Android), l’<strong>identifiant de l’application</strong> et des <strong>données d’utilisation du lecteur</strong> (par exemple la vidéo regardée, le démarrage, la pause ou la fin de la lecture). Le lecteur peut aussi enregistrer des informations sur votre appareil au moyen de témoins (cookies) ou de technologies semblables, comme le stockage local du navigateur. La vidéo démarre automatiquement.</p>
+  <p>Le lecteur est utilisé en <strong>mode de confidentialité renforcée</strong> (<code>youtube-nocookie.com</code>). Selon YouTube, une vue dans ce mode ne sert pas à personnaliser votre expérience sur YouTube ni les annonces qui vous sont présentées. Ce mode ne veut pas dire qu’aucune donnée n’est transmise à Google.</p>
+  <p>Google traite ces informations selon sa propre politique de confidentialité : <a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a>. L’utilisation du lecteur est aussi soumise aux <a href="https://www.youtube.com/t/terms">Conditions d’utilisation de YouTube</a>. Voir aussi nos <a href="conditions/">conditions d’utilisation</a>.</p>
+  <p>Vous pouvez désactiver l’option en tout temps dans le menu pause (« Scènes en vidéo : non »). Le jeu joue alors les scènes normales. Sans connexion Internet, ou si la vidéo ne peut pas être lue, le jeu joue aussi la scène normale.</p>
+
   <footer>
+    <p><a href="conditions/">Conditions d’utilisation</a></p>
     <p>© 2026 Jeff Gravel (CORES RDI). Cette page concerne uniquement <em>Le dresseur de champignons</em>.</p>
   </footer>
 </body>
