@@ -5,5 +5,10 @@ Page publique de la politique de confidentialité de l’application **Le dresse
 - Français : https://coresrdi.github.io/dresseur-de-champignons-privacy/
 - English : https://coresrdi.github.io/dresseur-de-champignons-privacy/en/
 
+Conditions d’utilisation :
+
+- Français : https://coresrdi.github.io/dresseur-de-champignons-privacy/conditions/
+- English : https://coresrdi.github.io/dresseur-de-champignons-privacy/en/conditions/
+
 Responsable : Jeff Gravel (CORES RDI) — coresrdi@gmail.com  
-Date : 24 novembre 2026
+Date : [à fixer : date de sortie de la version avec l’option « Scènes en vidéo »]
